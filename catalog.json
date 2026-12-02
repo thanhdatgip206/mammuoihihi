@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "23.5.0",
+      "file": "23.5.0.zip",
+      "name": "23.5.0",
+      "version": "23.5.0",
+      "desc": "",
+      "url": "https://pub-ecc444e790ba4cd99af88c5e68d33fc6.r2.dev/catalog/23.5.0.zip",
+      "size": 340474472,
+      "sha256": "b54b3cb28d36acfd6f5a09c3ec9fa7043fcfab7d459738f2efcc1062ea1c14bd"
+    },
+    {
+      "id": "23.0.1",
+      "file": "23.0.1.zip",
+      "name": "23.0.1",
+      "version": "23.0.1",
+      "desc": "",
+      "url": "https://pub-ecc444e790ba4cd99af88c5e68d33fc6.r2.dev/catalog/23.0.1.zip",
+      "size": 340547940,
+      "sha256": "80f7849c35da074c594bd4e1afde732931ccf34a4660b162aebfa1db0cc35edf"
+    }
+  ]
+}
